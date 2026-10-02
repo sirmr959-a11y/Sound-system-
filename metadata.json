@@ -1,0 +1,6 @@
+{
+  "name": "Sound Studio",
+  "description": "Professional multitrack DAW studio with channel rack, waveforms, comping lanes, stem split, and transport controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
